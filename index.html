@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>[Nome do Comércio] - [Ramo de Atuação]</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Cabeçalho -->
+  <header class="header">
+    <div class="container nav-container">
+      <a href="#" class="logo">[Nome do Comércio]</a>
+      <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menu">☰</button>
+      <nav class="nav" id="nav">
+        <a href="#sobre">Sobre</a>
+        <a href="#servicos">Serviços</a>
+        <a href="#contato">Contato</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Seção Principal (Hero) -->
+  <section class="hero">
+    <div class="container hero-content">
+      <h1>[Título de Destaque: Ex: O melhor pão artesanal do bairro]</h1>
+      <p>[Breve descrição do negócio e do diferencial para o cliente local.]</p>
+      <a href="https://wa.me/5521999999999?text=Olá!%20Vi%20o%20site%20e%20gostaria%20de%20mais%20informações." 
+         target="_blank" class="btn-whatsapp">
+        Falar no WhatsApp
+      </a>
+    </div>
+  </section>
+
+  <!-- Sobre -->
+  <section id="sobre" class="section">
+    <div class="container">
+      <h2>Sobre Nós</h2>
+      <p>[Conte um pouco sobre a história do empreendedor, tempo de atuação no bairro e compromisso com a comunidade.]</p>
+    </div>
+  </section>
+
+  <!-- Serviços / Produtos -->
+  <section id="servicos" class="section bg-light">
+    <div class="container">
+      <h2>Nossos Serviços</h2>
+      <div class="grid-servicos">
+        <div class="card">
+          <h3>[Serviço/Produto 1]</h3>
+          <p>[Descrição curta e clara.]</p>
+        </div>
+        <div class="card">
+          <h3>[Serviço/Produto 2]</h3>
+          <p>[Descrição curta e clara.]</p>
+        </div>
+        <div class="card">
+          <h3>[Serviço/Produto 3]</h3>
+          <p>[Descrição curta e clara.]</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contato e Horários -->
+  <section id="contato" class="section">
+    <div class="container">
+      <h2>Onde Estamos e Horários</h2>
+      <p><strong>Endereço:</strong> [Rua, Número - Bairro, Cidade - RJ]</p>
+      <p><strong>Horário de Funcionamento:</strong> [Ex: Segunda a Sábado, das 08h às 18h]</p>
+      <p><strong>Instagram:</strong> [@perfil_do_comercio]</p>
+    </div>
+  </section>
+
+  <!-- Rodapé -->
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2026 [Nome do Comércio]. Todos os direitos reservados.</p>
+      <p class="credito">Projeto de Extensão Universitária - Gestão da TI</p>
+    </div>
+  </footer>
+
+  <!-- Script simples para o menu no celular -->
+  <script>
+    const toggle = document.getElementById('menu-toggle');
+    const nav = document.getElementById('nav');
+    toggle.addEventListener('click', () => {
+      nav.classList.toggle('active');
+    });
+  </script>
+</body>
+</html>
